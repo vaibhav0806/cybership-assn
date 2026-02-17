@@ -124,6 +124,17 @@ npm run typecheck   # tsc --noEmit
 | `UPS_ACCOUNT_NUMBER` | No | — |
 | `UPS_TIMEOUT_MS` | No | `10000` |
 
+## What I'd Improve Given More Time
+
+- **Additional carriers:** Implement FedEx, USPS, and DHL adapters to prove the extensibility of the strategy pattern in practice.
+- **Additional operations:** Add `purchaseLabel()`, `trackShipment()`, and `validateAddress()` to the `CarrierAdapter` interface with default `OperationNotSupportedError` throws, then implement them per carrier.
+- **Retry with backoff:** The HTTP client currently retries only on 401. Adding exponential backoff for 429 (using the `Retry-After` header) and transient 5xx errors would improve resilience.
+- **Persistent token storage:** The OAuth token is cached in-memory only. For serverless or multi-instance deployments, storing tokens in Redis or a similar shared cache would avoid redundant OAuth calls.
+- **Rate response caching:** Cache rate quotes for identical requests with a short TTL to reduce API calls and latency for repeated lookups.
+- **Structured logging:** Add a logger interface (e.g. pino) with correlation IDs per request for observability in production.
+- **Integration tests against UPS sandbox:** The current tests use stubbed HTTP. Adding an optional test suite that hits the real UPS sandbox would catch API contract drift.
+- **CI pipeline:** GitHub Actions workflow for type checking, testing, and publishing.
+
 ## Tech Stack
 
 - **Runtime:** Node 20+ (native `fetch`)
