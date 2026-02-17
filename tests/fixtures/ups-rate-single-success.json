@@ -1,0 +1,26 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      }
+    },
+    "RatedShipment": {
+      "Service": { "Code": "03" },
+      "TotalCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "12.50"
+      },
+      "GuaranteedDelivery": {
+        "BusinessDaysInTransit": "5"
+      },
+      "RatedPackage": {
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "12.50"
+        }
+      }
+    }
+  }
+}

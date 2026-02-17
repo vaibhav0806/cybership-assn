@@ -1,0 +1,60 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": { "Code": "03" },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "12.50"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "5"
+        },
+        "RatedPackage": {
+          "TotalCharges": {
+            "CurrencyCode": "USD",
+            "MonetaryValue": "12.50"
+          }
+        }
+      },
+      {
+        "Service": { "Code": "02" },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "25.75"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "2"
+        },
+        "RatedPackage": {
+          "TotalCharges": {
+            "CurrencyCode": "USD",
+            "MonetaryValue": "25.75"
+          }
+        }
+      },
+      {
+        "Service": { "Code": "01" },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "45.00"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "1"
+        },
+        "RatedPackage": {
+          "TotalCharges": {
+            "CurrencyCode": "USD",
+            "MonetaryValue": "45.00"
+          }
+        }
+      }
+    ]
+  }
+}
